@@ -1,1 +1,3 @@
 This is the info file for VCS assessment
+First line for amend test
+Second line added via amend
